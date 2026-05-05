@@ -11,7 +11,6 @@ class TennisGame1:
         elif player_name == self.player2_name:
             self.player2_points += 1
 
-
     def score(self):
         result = ""
         temp_score = 0

@@ -8,7 +8,7 @@ def create_grid(rows, cols):
 
 
 def draw_grid(grid):
-    os.system('cls' if os.name == 'nt' else 'clear')
+    os.system("cls" if os.name == "nt" else "clear")
     for row in grid:
         print("".join(["O" if cell else "." for cell in row]))
 
@@ -55,6 +55,7 @@ def main():
             time.sleep(1)
     except KeyboardInterrupt:
         print("\nGra zatrzymana.")
+
 
 if __name__ == "__main__":
     main()
