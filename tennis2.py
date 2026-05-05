@@ -3,12 +3,12 @@ class TennisGame2:
         self.player1_name = player1_name
         self.player2_name = player2_name
 
-        #zmiana nazwy
+        # zmiana nazwy
         self.player1_points = 0
         self.player2_points = 0
 
     def won_point(self, player_name):
-        #hardcode nazw
+        # hardcode nazw
         if player_name == self.player1_name:
             self.p1_score()
         elif player_name == self.player2_name:
@@ -34,7 +34,7 @@ class TennisGame2:
             player2_result = self._point_name(self.player2_points)
             result = player1_result + "-" + player2_result
 
-        #przeniesienie logiki przewagi i wygranej do osobnej funkcji
+        # przeniesienie logiki przewagi i wygranej do osobnej funkcji
         else:
             result = self._advantage_or_win()
 
@@ -61,7 +61,6 @@ class TennisGame2:
         if point_difference >= 2:
             return "Win for " + self.player1_name
         return "Win for " + self.player2_name
-
 
     def p1_score(self):
         self.player1_points += 1
